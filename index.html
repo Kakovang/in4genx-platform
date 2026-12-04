@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In4Gen-X AI Solutions</title>
+<meta name="description" content="In4Gen-X AI Solutions — websites, social media and AI-ready systems for Papua New Guinea. Built for phones, in English and Tok Pisin, with clear prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: established PNG consultancy — calm, formal, confident (In4Gen-X 2030 style)
+   IDEA: an evening briefing room: dark wall, one lime light, a printed prospectus
+   PICTURE: glowing grid with a network over PNG behind the serif name
+   COLOUR+TYPE: near-black + lime only; Cormorant Garamond light for statements, Outfit for everything else
+   LAYOUT: centred hero, then left-aligned bands of square-cornered cards, one column on phones */
+:root{color-scheme:dark;--bg:#0a0a09;--bg2:#121210;--panel:#161614;--line:#2a2a22;--ink:#f3f0e8;--muted:#a3a396;--dim:#77776b;--lime:#a9cc3b;--lime-d:#1c2210;--serif:"Cormorant Garamond",Georgia,serif;--sans:Outfit,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.85 var(--sans);overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(64px,9vw,120px) max(6vw,20px)}
+.wrap{max-width:1160px;margin:0 auto}
+.eyebrow{font:500 13px/1.4 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--lime);margin:0 0 22px}
+.h2{font:300 clamp(38px,6vw,64px)/1.08 var(--serif);margin:0 0 26px;text-wrap:balance}
+.h2 em,.h1 em{font-style:italic;color:var(--lime)}
+.lead{color:var(--muted);max-width:640px;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 34px;font:500 14px var(--sans);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;border:1px solid var(--lime);background:var(--lime);color:#11140a;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:#55554a}
+.btn:hover{filter:brightness(1.08)}.btn.ghost:hover{border-color:var(--lime)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+[data-tp]{display:none}html[lang=tpi] [data-tp]{display:revert}html[lang=tpi] [data-en]{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(10,10,9,.92);backdrop-filter:blur(10px);border-bottom:1px solid #22221b}
+.top .wrap{display:flex;align-items:center;gap:28px;padding:16px max(6vw,20px);max-width:none;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.logo b{font:500 24px var(--serif);letter-spacing:.01em}
+.nav{display:flex;gap:30px;flex-wrap:wrap}
+.nav a{font:400 14px var(--sans);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:#d6d3c8;padding:8px 0}
+.nav a:hover{color:var(--lime)}
+.lang{display:flex;border:1px solid #3a3a31}
+.lang button{all:unset;cursor:pointer;font:500 12px var(--sans);letter-spacing:.14em;padding:8px 12px;color:var(--muted)}
+.lang button[aria-pressed=true]{background:var(--lime);color:#11140a}
+@media(max-width:860px){.top .wrap{gap:14px}.nav{order:3;width:100%;gap:22px;overflow-x:auto;flex-wrap:nowrap}.nav a{flex:none;font-size:13px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="In4Gen-X home">
+      <svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M17 2a13 13 0 0 0-8 23.3c1.6 1.3 2.5 3 2.5 4.7h11c0-1.7.9-3.4 2.5-4.7A13 13 0 0 0 17 2z" fill="#f3ead2"/><path d="M17 26V15M17 15l-5-4M17 15l5-4M12 11V8M22 11V8" stroke="#3b4a14" stroke-width="1.6" fill="none"/><circle cx="12" cy="7" r="2.2" fill="#a9cc3b"/><circle cx="22" cy="7" r="2.2" fill="#a9cc3b"/><circle cx="17" cy="15" r="2" fill="#a9cc3b"/><rect x="11" y="31" width="12" height="3" rx="1.5" fill="#f3ead2"/><rect x="12.5" y="35.5" width="9" height="3" rx="1.5" fill="#f3ead2"/></svg>
+      <b>In4Gen-X</b>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#platforms"><span data-en>Our platforms</span><span data-tp>Ol platfom</span></a>
+      <a href="#services"><span data-en>Services</span><span data-tp>Ol sevis</span></a>
+      <a href="#about"><span data-en>About</span><span data-tp>Long mipela</span></a>
+      <a href="#contact"><span data-en>Contact</span><span data-tp>Toktok</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="lang-en" aria-pressed="true">EN</button>
+      <button type="button" id="lang-tp" aria-pressed="false">TP</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;text-align:center;overflow:hidden;padding-top:clamp(70px,11vw,150px);padding-bottom:clamp(70px,10vw,130px);background:radial-gradient(70% 60% at 75% 10%,rgba(169,204,59,.16),transparent 60%),radial-gradient(60% 50% at 20% 90%,rgba(169,204,59,.08),transparent 70%),var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(169,204,59,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(169,204,59,.06) 1px,transparent 1px);background-size:90px 90px;mask-image:radial-gradient(80% 70% at 50% 40%,#000,transparent)}
+.hero svg.net{position:absolute;inset:auto 0 0 0;width:100%;height:70%;opacity:.55;pointer-events:none}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.net g.pulse circle{animation:pulse 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.net g.pulse circle:nth-child(2n){animation-delay:-1.1s}.net g.pulse circle:nth-child(3n){animation-delay:-2.2s}
+@keyframes pulse{50%{opacity:.35;transform:scale(.6)}}
+.hero .wrap{position:relative}
+.rule{display:flex;align-items:center;justify-content:center;gap:22px}
+.rule::before,.rule::after{content:"";height:1px;width:clamp(30px,8vw,90px);background:var(--lime)}
+.h1{font:300 clamp(60px,11vw,128px)/1 var(--serif);margin:26px 0 8px;letter-spacing:-.01em}
+.h1 em{display:block;font-weight:300}
+.tag{font:italic 300 clamp(24px,3.4vw,34px)/1.3 var(--serif);color:#c9c6bb;margin:18px 0 34px}
+.hero .lead{margin:0 auto 46px;color:#cfccc1}
+.cta{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.scroll-cue{margin-top:56px;font:400 13px var(--sans);letter-spacing:.24em;color:var(--dim)}
+.scroll-cue::after{content:"";display:block;width:1px;height:46px;margin:12px auto 0;background:linear-gradient(var(--lime),transparent);animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{50%{transform:translateY(8px);opacity:.4}}
+</style>
+<section class="band hero" id="home">
+  <canvas id="hero-dots" aria-hidden="true"></canvas>
+  <svg class="net" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><radialGradient id="dot"><stop offset="0" stop-color="#d9f07a"/><stop offset="1" stop-color="#a9cc3b" stop-opacity="0"/></radialGradient></defs>
+    <path d="M-50 480 Q 600 120 1250 470" fill="none" stroke="#a9cc3b" stroke-opacity=".25"/>
+    <path d="M-50 500 Q 600 200 1250 500" fill="none" stroke="#a9cc3b" stroke-opacity=".14"/>
+    <path d="M780 330 l40-18 60 6 40 30 70 10 30 34 -40 8 -60-22 -50 6 -45-26z" fill="#a9cc3b" fill-opacity=".07" stroke="#a9cc3b" stroke-opacity=".35"/>
+    <g stroke="#a9cc3b" stroke-opacity=".35"><path d="M820 320 L900 336 L960 372 L1010 380"/><path d="M900 336 L880 300 L940 280"/><path d="M200 400 L330 340 L470 330 L600 300"/></g>
+    <g class="pulse" fill="url(#dot)"><circle cx="820" cy="320" r="9"/><circle cx="900" cy="336" r="12"/><circle cx="960" cy="372" r="8"/><circle cx="1010" cy="380" r="7"/><circle cx="880" cy="300" r="6"/><circle cx="940" cy="280" r="7"/><circle cx="330" cy="340" r="7"/><circle cx="470" cy="330" r="6"/><circle cx="600" cy="300" r="8"/></g>
+  </svg>
+  <div class="wrap">
+    <p class="eyebrow rule">Papua New Guinea</p>
+    <h1 class="h1">In4Gen-X <em>AI Solutions</em></h1>
+    <p class="tag">Intelligence for What's Next.</p>
+    <p class="lead">
+      <span data-en>Websites, social media and AI-ready systems for PNG businesses, government and communities. Built for phones, in English and Tok Pisin, with clear prices.</span>
+      <span data-tp>Mipela wokim websait, Facebook na WhatsApp pes, na ol sistem bilong bisnis, gavman na komuniti long PNG. Em i wok gut long fon, long Inglis na Tok Pisin, na pe i klia.</span>
+    </p>
+    <div class="cta">
+      <a class="btn" href="#quote"><span data-en>Get a free quote</span><span data-tp>Kisim fri kwot</span></a>
+      <a class="btn ghost" href="#platforms"><span data-en>Our platforms</span><span data-tp>Ol platfom</span></a>
+    </div>
+    <div class="scroll-cue">Scroll</div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));margin-top:56px;padding:1px 0 0 1px}
+.card{background:var(--panel);border:1px solid var(--line);margin:-1px 0 0 -1px;padding:clamp(28px,3.4vw,44px);display:flex;flex-direction:column;gap:12px}
+.card h3{font:500 22px/1.3 var(--sans);margin:0}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.status{align-self:flex-start;font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:5px 10px;border:1px solid #4a4a3e;color:var(--muted)}
+.status.live{border-color:var(--lime);color:var(--lime)}
+.glyph{width:44px;height:44px;margin-bottom:6px}
+.card .pic{display:block;width:calc(100% + 2*clamp(28px,3.4vw,44px));max-width:none;margin:calc(-1*clamp(28px,3.4vw,44px)) calc(-1*clamp(28px,3.4vw,44px)) 14px;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid var(--line)}
+</style>
+<section class="band" id="platforms" style="background:var(--bg2)">
+  <div class="wrap">
+    <p class="eyebrow">Our platforms</p>
+    <h2 class="h2">Built for PNG. <em>Built to last.</em></h2>
+    <p class="lead">Every platform we build for a client becomes a tested product others can use too. These are ours, live or on the way.</p>
+    <div class="grid" id="platform-grid"></div>
+  </div>
+</section>
+
+<style>
+.price{font:300 clamp(38px,4.5vw,50px)/1 var(--serif);color:var(--ink);margin:10px 0 2px}
+.price small{font:400 14px var(--sans);color:var(--muted);letter-spacing:.06em}
+.card ul{margin:6px 0 0;padding:0;list-style:none;color:var(--muted);font-size:15px;line-height:1.7}
+.card li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--lime);margin:0 12px 2px 0}
+.num{font:500 13px var(--sans);letter-spacing:.24em;color:var(--lime)}
+.note{margin-top:22px;color:var(--dim);font-size:15px}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <p class="eyebrow"><span data-en>Services and prices</span><span data-tp>Ol sevis na pe</span></p>
+    <h2 class="h2">Clear prices, <em>no surprises.</em></h2>
+    <p class="lead">All prices in kina. Domain names and hosting are billed at cost. Extra pages, features and all systems work are quoted in writing before anything starts.</p>
+    <div class="grid" id="service-grid"></div>
+  </div>
+</section>
+
+<style>
+.quote{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px;margin-top:48px;align-items:start}
+.picks{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.pick{display:flex;align-items:center;gap:16px;background:var(--panel);padding:18px 22px;cursor:pointer;min-height:64px}
+.pick input{width:20px;height:20px;accent-color:var(--lime);flex:none}
+.pick span{flex:1}.pick b{font:500 17px var(--sans)}
+.pick em{font-style:normal;color:var(--muted);white-space:nowrap}
+.field{display:grid;gap:10px;margin-top:26px}
+.field label{font:500 13px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.field input,.field select,.field textarea{font:400 16px var(--sans);color:var(--ink);background:#1d1f17;border:1px solid #3a3d2e;padding:15px 16px;width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.sum{position:sticky;top:110px;background:var(--panel);border:1px solid var(--line);padding:32px}
+.sum h3{font:400 30px var(--serif);margin:0 0 16px}
+.sum .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}
+.sum .row b{color:var(--ink);font-weight:400;white-space:nowrap}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:20px 0 6px}
+.total span{letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:var(--muted)}
+.total b{font:300 44px var(--serif);color:var(--lime)}
+.sum .btn{width:100%;margin-top:14px}
+.msg{font-size:14px;color:var(--muted);margin-top:14px}
+@media(max-width:860px){.quote{grid-template-columns:1fr}.sum{position:static}.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="quote" style="background:linear-gradient(180deg,var(--lime-d),var(--bg2))">
+  <div class="wrap">
+    <p class="eyebrow"><span data-en>Free quote</span><span data-tp>Fri kwot</span></p>
+    <h2 class="h2">Choose what you need, <em>see the price.</em></h2>
+    <p class="lead">Tick one or more and tell us about your business. There is no charge until you accept a written quote.</p>
+    <form class="quote" id="quote-form" novalidate>
+      <div>
+        <div class="picks" id="picks"></div>
+        <div class="two">
+          <div class="field"><label for="q-name">Full name *</label><input id="q-name" required autocomplete="name"></div>
+          <div class="field"><label for="q-biz">Business or organisation</label><input id="q-biz" autocomplete="organization"></div>
+          <div class="field"><label for="q-phone">Phone or WhatsApp *</label><input id="q-phone" type="tel" required autocomplete="tel"></div>
+          <div class="field"><label for="q-email">Email</label><input id="q-email" type="email" autocomplete="email"></div>
+        </div>
+        <div class="field"><label for="q-type">I am a…</label>
+          <select id="q-type"><option>Startup</option><option>Established business</option><option>Provincial or district government</option><option>Government agency</option><option>NGO or church</option><option>Development partner</option><option>Individual</option></select></div>
+        <div class="field"><label for="q-msg">Tell us about your project</label><textarea id="q-msg" rows="4"></textarea></div>
+      </div>
+      <aside class="sum" aria-live="polite">
+        <h3>Your quote</h3>
+        <div id="sum-rows"><p class="msg" style="margin:0">Tick a service to see your price.</p></div>
+        <div class="total"><span>One-off</span><b id="sum-total">—</b></div>
+        <div id="sum-monthly" class="msg" style="margin:0"></div>
+        <button class="btn" type="submit"><span data-en>Send on WhatsApp</span><span data-tp>Salim long WhatsApp</span></button>
+        <p class="msg" id="q-status">Opens WhatsApp with your quote ready to send to +675 8177 2141.</p>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<style>
+.field-band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);align-items:center}
+.h2.sans{font:600 clamp(32px,4.6vw,50px)/1.12 var(--sans);letter-spacing:-.01em}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.stats b{display:block;font:600 clamp(40px,5vw,58px)/1 var(--sans);color:var(--lime)}
+.stats span{display:block;margin-top:10px;font:400 13px/1.7 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.strip{display:block;width:100%;max-width:1160px;margin:0 auto clamp(40px,6vw,72px);height:auto;aspect-ratio:16/7;object-fit:cover;object-position:center 40%;border:1px solid var(--line)}
+@media(max-width:600px){.strip{aspect-ratio:4/3;object-position:30% 40%}}
+.poster{width:100%;max-width:420px;justify-self:center;height:auto;border:1px solid #33372a;box-shadow:0 40px 80px -40px rgba(169,204,59,.35)}
+.token{aspect-ratio:4/5;max-width:420px;width:100%;justify-self:center;background:linear-gradient(160deg,#1c1f14,#0f100c);border:1px solid #33372a;padding:34px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 40px 80px -40px rgba(169,204,59,.35)}
+.token svg{width:62%;margin:0 auto}
+.token p{margin:0;text-align:center;font:italic 300 22px var(--serif);color:#d8d5c9}
+@media(max-width:860px){.field-band{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work">
+  <img class="strip" src="img/qr-data-stand.jpg" width="1400" height="1120" loading="lazy" alt="QR DATA team selling Wasa Data WiFi tokens at a market stall with banners">
+  <div class="wrap field-band">
+    <div>
+      <p class="eyebrow">In the field</p>
+      <h2 class="h2 sans">Built in Port Moresby. Working in the villages.</h2>
+      <p class="lead">QR DATA (Wasa Data) is already on the ground at Hanuabada Village: prepaid WiFi data sold as QR tokens at the market closest to you. No scratch cards, no typing — just scan and connect.</p>
+      <div class="stats">
+        <div><b>K1</b><span>500MB<br>token</span></div>
+        <div><b>K2</b><span>1GB<br>token</span></div>
+        <div><b>Live</b><span>Hanuabada<br>Village</span></div>
+      </div>
+    </div>
+    <img class="poster" src="img/qr-data-poster.jpg" width="752" height="1169" loading="lazy" alt="Wasa Data poster: K1 for 500MB and K2 for 1GB QR tokens, no scratching, no typing, just scan and connect">
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--bg2);padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow" style="padding-top:clamp(64px,9vw,120px)">Our work</p>
+    <h2 class="h2">Projects we have <em>delivered and are building.</em></h2>
+    <div class="grid" id="work-grid"></div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:40px;margin-top:56px;counter-reset:s}
+.step{border-top:1px solid var(--line);padding-top:26px}
+.step::before{counter-increment:s;content:counter(s);display:block;font:300 60px/1 var(--serif);color:var(--lime);margin-bottom:16px}
+.step h3{font:500 20px var(--sans);margin:0 0 8px}.step p{margin:0;color:var(--muted);font-size:16px}
+</style>
+<section class="band" id="how">
+  <div class="wrap">
+    <p class="eyebrow"><span data-en>How it works</span><span data-tp>Hau mipela wok</span></p>
+    <h2 class="h2">From first message <em>to launch.</em></h2>
+    <div class="steps">
+      <div class="step"><h3>Tell us what you need</h3><p>WhatsApp, call or use the quote form. We listen first.</p></div>
+      <div class="step"><h3>Get a written quote</h3><p>Scope, price and timeline agreed in writing before any work starts.</p></div>
+      <div class="step"><h3>Review, approve, launch</h3><p>You see a preview and approve it before anything goes live.</p></div>
+    </div>
+    <p class="note">You own your domain, content and accounts. All logins are handed over to you.</p>
+  </div>
+</section>
+
+<style>
+.timeline{margin-top:48px;border-left:1px solid var(--lime);padding-left:34px;display:grid;gap:34px}
+.timeline div{position:relative}
+.timeline div::before{content:"";position:absolute;left:-41px;top:9px;width:13px;height:13px;border-radius:50%;background:var(--bg2);border:2px solid var(--lime)}
+.timeline h3{font:500 19px var(--sans);margin:0 0 4px}.timeline p{margin:0;color:var(--muted);font-size:16px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px)}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+</style>
+<section class="band" id="startup" style="background:var(--bg2)">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Free help for startups</p>
+      <h2 class="h2">Registered with IPA? <em>Here's what comes next.</em></h2>
+      <p class="lead">We guide new businesses through the steps after IPA registration, free. IPA and IRC make the final registration and tax decisions.</p>
+    </div>
+    <div class="timeline">
+      <div><h3>Register your business with IPA</h3><p>Your business name or company is on record.</p></div>
+      <div><h3>Get your TIN from IRC</h3><p>Your tax number, needed for invoices and contracts.</p></div>
+      <div><h3>Open a business bank account</h3><p>Keep business money separate from day one.</p></div>
+      <div><h3>Keep records and renew on time</h3><p>Simple habits that keep you trading and bankable.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="partners">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center">Who we work with</p>
+    <h2 class="h2" style="text-align:center">Partners in <em>PNG's digital future.</em></h2>
+    <div class="grid" id="partner-grid"></div>
+  </div>
+</section>
+
+<style>
+.founder{border:1px solid #2f3324;background:linear-gradient(160deg,#14160f,#0f0f0d);padding:clamp(30px,5vw,64px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:center}
+.founder img{width:clamp(120px,16vw,180px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid var(--lime);box-shadow:0 0 0 8px rgba(169,204,59,.1)}
+.founder h2{font:300 clamp(36px,5vw,56px)/1.08 var(--serif);margin:0}
+.founder h2 em{color:var(--lime)}
+.role{font:400 14px var(--sans);letter-spacing:.18em;color:var(--muted);margin:14px 0 0}
+.founder .body{grid-column:1/-1;color:var(--muted);display:grid;gap:18px}
+.founder .body p{margin:0}
+.reg{grid-column:1/-1;border-top:1px solid #2f3324;padding-top:26px;font:400 14px/2 var(--sans);letter-spacing:.14em;color:var(--dim)}
+@media(max-width:600px){.founder{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="founder">
+      <img alt="Kelamon Maven, founder of In4Gen-X AI Solutions" src="img/founder.jpg" width="480" height="480">
+      <div>
+        <h2>Founded by<br><em>Kelamon Maven</em></h2>
+        <p class="role">Founder &amp; Director — In4Gen-X AI Solutions</p>
+      </div>
+      <div class="body">
+        <p>Kelamon Maven set up In4Gen-X to build a PNG-owned company that matches international standards in technology, and puts that capability to work for Papua New Guinea's people, businesses and provinces.</p>
+        <p>We do not apply foreign templates. We build what works here: for basic phones, weak connections and real PNG conditions.</p>
+      </div>
+      <div class="reg">IPA Registration 6-146389848 &nbsp;|&nbsp; IRC TIN 500640418<br>Registered business name: In4Gen-X AI Solutions</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{text-align:center;background:radial-gradient(60% 80% at 50% 0%,rgba(169,204,59,.14),transparent 70%),#151810}
+.contact .rule-top{width:120px;height:1px;background:var(--lime);margin:0 auto 46px}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:52px auto 0;max-width:980px;text-align:left}
+.ways a,.ways div{background:#121410;padding:28px;text-decoration:none;display:block}
+.ways span{display:block;font:500 12px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--lime);margin-bottom:8px}
+.ways b{font:400 18px var(--sans);overflow-wrap:anywhere}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div class="rule-top"></div>
+    <h2 class="h2"><span data-en>Ready to work with In4Gen-X?</span><span data-tp>Yu redi long wok wantaim In4Gen-X?</span></h2>
+    <p class="lead" style="margin:0 auto">Whether you are a startup, an established business, a provincial government, an agency or a development partner, we invite you to begin the conversation.</p>
+    <div class="ways">
+      <a href="https://wa.me/67581772141"><span>WhatsApp</span><b>+675 8177 2141</b></a>
+      <a href="tel:+67581772141"><span>Phone</span><b>+675 8177 2141</b></a>
+      <a href="mailto:in4genx@gmail.com"><span>Email</span><b>in4genx@gmail.com</b></a>
+      <div><span>Post</span><b>P.O. Box 1734, Waterfront, NCD, Papua New Guinea</b></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{padding:46px max(6vw,20px);border-top:1px solid #22221b;display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;color:var(--dim);font-size:14px}
+footer i{font:italic 300 20px var(--serif);color:#c9c6bb}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.wa svg{width:32px;height:32px}
+</style>
+<footer>
+  <i>Intelligence for What's Next.</i>
+  <span>© 2026 In4Gen-X AI Solutions · Port Moresby, Papua New Guinea</span>
+</footer>
+<a class="wa" href="https://wa.me/67581772141" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const kina = n => "K" + n.toLocaleString("en-US");
+const icon = d => `<svg class="glyph" viewBox="0 0 44 44" fill="none" stroke="#a9cc3b" stroke-width="1.5" aria-hidden="true">${d}</svg>`;
+const I = {
+  wifi:'<path d="M8 18a20 20 0 0 1 28 0M13 23a13 13 0 0 1 18 0M18 28a6 6 0 0 1 8 0"/><circle cx="22" cy="33" r="1.8" fill="#a9cc3b"/>',
+  ai:'<rect x="11" y="11" width="22" height="22"/><path d="M17 11V6M27 11V6M17 38v-5M27 38v-5M11 17H6M11 27H6M38 17h-5M38 27h-5"/><circle cx="22" cy="22" r="4"/>',
+  task:'<rect x="9" y="8" width="26" height="30"/><path d="M15 17l3 3 6-6M15 28h14M15 33h9"/>',
+  bank:'<path d="M7 18 22 9l15 9H7zM10 18v14M18 18v14M26 18v14M34 18v14M6 35h32"/>',
+  health:'<path d="M22 37s-13-8-13-18a7 7 0 0 1 13-3 7 7 0 0 1 13 3c0 10-13 18-13 18z"/><path d="M16 22h4l2-4 3 8 2-4h3"/>',
+  cab:'<path d="M8 27l3-9h22l3 9v6H8zM11 33v3M33 33v3"/><circle cx="14" cy="29" r="1.6"/><circle cx="30" cy="29" r="1.6"/><path d="M18 14h8"/>',
+  gov:'<path d="M7 16 22 8l15 8M10 16v15M17 16v15M27 16v15M34 16v15M6 35h32"/>',
+  globe:'<circle cx="22" cy="22" r="14"/><path d="M8 22h28M22 8c5 5 5 23 0 28M22 8c-5 5-5 23 0 28"/>',
+  shop:'<path d="M8 16h28l-2 18H10zM15 16a7 7 0 0 1 14 0"/>',
+  people:'<circle cx="16" cy="16" r="5"/><circle cx="29" cy="18" r="4"/><path d="M6 35a10 10 0 0 1 20 0M24 34a8 8 0 0 1 14 0"/>'
+};
+const platforms = [
+  {i:"wifi", img:"img/qr-data-poster.jpg", pos:"center 30%", alt:"Wasa Data poster", n:"QR DATA · Wasa Data", s:"Live", d:"Prepaid WiFi data sold as QR tokens: K1 for 500MB, K2 for 1GB. Running at Hanuabada Village."},
+  {i:"ai", n:"HATWOK AI", s:"Coming soon", d:"A hard-working AI office assistant that takes spoken instructions and turns meetings into reports."},
+  {i:"task", n:"TaskHub", s:"In development", d:"Task and team management for PNG offices, ready to brand as your own."},
+  {i:"bank", img:"img/mysme.jpg", pos:"center 35%", alt:"Market vendor showing the MySME app on his phone", n:"MySME", s:"In development", d:"Banking for people who cannot bank yet, starting with market mothers, through a partner bank."},
+  {i:"health", n:"MediAssist PNG", s:"In development", d:"AI health guidance for patients in isolated areas and emergencies."},
+  {i:"cab", img:"img/mycab.jpg", pos:"center 55%", alt:"MyCAB poster: a taxi driver accepting a ride on the app and a happy customer in Port Moresby", n:"MyCAB", s:"In development", d:"Taxi made smarter: a taxi app for drivers and customers in PNG. Find a ride, get a ride, then rate and appreciate your driver."}
+];
+document.getElementById("platform-grid").innerHTML = platforms.map(p => `<article class="card">${p.img ? `<img class="pic" src="${p.img}" alt="${esc(p.alt)}" loading="lazy" style="object-position:${p.pos}">` : icon(I[p.i])}<span class="status ${p.s === "Live" ? "live" : ""}">${esc(p.s)}</span><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p></article>`).join("");
+
+const services = [
+  {id:"get-found", n:"Get found", tp:"Ol i painim yu", p:450, list:["Facebook business page","WhatsApp Business with catalogue","Google Maps listing","Profile and cover images"]},
+  {id:"website-starter", n:"Website: Starter", tp:"Websait: Stata", p:1500, list:["Up to 5 pages","Built for phones","First-year hosting setup"]},
+  {id:"website-business", n:"Website: Business", tp:"Websait: Bisnis", p:3500, list:["Up to 12 pages","Booking or enquiry forms","First-year hosting setup"]},
+  {id:"website-shop", n:"Website: Online shop", tp:"Websait: Stoa long intanet", p:6000, list:["Sell your products online","Orders straight to WhatsApp","First-year hosting setup"]},
+  {id:"systems-apps", n:"Systems and apps", tp:"Sistem na ap", p:12000, from:true, list:["Member registers, QR-verified ID cards","Dashboards and reports","Works offline on phones"]},
+  {id:"documents", n:"Business documents", tp:"Ol pepa bilong bisnis", p:null, list:["Startup and business proposals","Business plans and write-ups","Bank and loan documentation"]},
+  {id:"ongoing-care", n:"Ongoing care", tp:"Lukautim olgeta taim", p:250, monthly:true, list:["Content updates and monthly posts","Hosting, backups, security checks","WhatsApp help"]}
+];
+const priceText = s => s.p == null ? `Quote<small> per document</small>` : `${s.from ? "<small>from </small>" : ""}${kina(s.p)}${s.monthly ? "<small> / month</small>" : ""}`;
+document.getElementById("service-grid").innerHTML = services.map((s, k) => `<article class="card"><span class="num">${String(k + 1).padStart(2, "0")}</span><h3><span data-en>${esc(s.n)}</span><span data-tp>${esc(s.tp)}</span></h3><div class="price">${priceText(s)}</div><ul>${s.list.map(x => `<li>${esc(x)}</li>`).join("")}</ul></article>`).join("");
+
+document.getElementById("picks").innerHTML = services.map(s => `<label class="pick"><input type="checkbox" value="${s.id}"><span><b>${esc(s.n)}</b></span><em>${s.p == null ? "Quote" : (s.from ? "from " : "") + kina(s.p) + (s.monthly ? "/mo" : "")}</em></label>`).join("");
+
+const work = [
+  {i:"wifi", n:"QR DATA (Wasa Data)", s:"Live", d:"WiFi data tokens at Hanuabada market — K1 for 500MB, K2 for 1GB. Scan and connect."},
+  {i:"gov", n:"Reserve Police ID Card & Reporting System", s:"In development", d:"Secure member register, QR-verified ID cards and phone-based reporting. Technical design and build by In4Gen-X."},
+  {i:"shop", n:"Grace Hair Salon", s:"Completed", d:"A one-page website for a braiding salon, with bookings made through WhatsApp."}
+];
+document.getElementById("work-grid").innerHTML = work.map(p => `<article class="card">${icon(I[p.i])}<span class="status ${p.s !== "In development" ? "live" : ""}">${esc(p.s)}</span><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p></article>`).join("");
+
+const partners = [
+  {i:"gov", n:"Provincial and district governments", d:"Registers, reporting tools and dashboards built for basic phones and weak connections."},
+  {i:"people", n:"NGOs, churches and communities", d:"Member registers, ID cards and simple tools that work in the field."},
+  {i:"shop", n:"Startups and small businesses", d:"Getting found online, a first website and the paperwork to grow."},
+  {i:"globe", n:"Development partners", d:"A local delivery partner for digital programmes in PNG."}
+];
+document.getElementById("partner-grid").innerHTML = partners.map(p => `<article class="card">${icon(I[p.i])}<h3>${esc(p.n)}</h3><p>${esc(p.d)}</p></article>`).join("");
+
+/* quote */
+const form = document.getElementById("quote-form");
+const chosen = () => [...form.querySelectorAll(".pick input:checked")].map(c => services.find(s => s.id === c.value));
+function update() {
+  const c = chosen();
+  const rows = document.getElementById("sum-rows");
+  rows.innerHTML = c.length ? c.map(s => `<div class="row"><span>${esc(s.n)}</span><b>${s.p == null ? "Quote" : (s.from ? "from " : "") + kina(s.p) + (s.monthly ? "/mo" : "")}</b></div>`).join("") : `<p class="msg" style="margin:0">Tick a service to see your price.</p>`;
+  const once = c.filter(s => !s.monthly && s.p != null).reduce((a, s) => a + s.p, 0);
+  const monthly = c.filter(s => s.monthly).reduce((a, s) => a + s.p, 0);
+  const from = c.some(s => s.from), q = c.some(s => s.p == null);
+  document.getElementById("sum-total").textContent = once ? (from ? "from " : "") + kina(once) : "—";
+  document.getElementById("sum-monthly").textContent = [monthly ? `Plus ${kina(monthly)} per month` : "", q ? "Documents are quoted after we talk" : ""].filter(Boolean).join(" · ");
+  return { c, once, monthly, from };
+}
+form.addEventListener("change", update);
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const { c, once, monthly, from } = update();
+  const st = document.getElementById("q-status");
+  const name = form.querySelector("#q-name").value.trim(), phone = form.querySelector("#q-phone").value.trim();
+  if (!c.length) { st.textContent = "Please tick at least one service."; return; }
+  if (!name || !phone) { st.textContent = "Please add your name and phone number."; (name ? form.querySelector("#q-phone") : form.querySelector("#q-name")).focus(); return; }
+  const lines = [
+    "Hello In4Gen-X, I would like a quote.", "",
+    ...c.map(s => `• ${s.n}: ${s.p == null ? "quote" : (s.from ? "from " : "") + kina(s.p) + (s.monthly ? "/month" : "")}`),
+    once ? `One-off: ${from ? "from " : ""}${kina(once)}` : "", monthly ? `Monthly: ${kina(monthly)}` : "", "",
+    `Name: ${name}`, `Business: ${form.querySelector("#q-biz").value.trim() || "-"}`,
+    `Phone: ${phone}`, `Email: ${form.querySelector("#q-email").value.trim() || "-"}`,
+    `I am a: ${form.querySelector("#q-type").value}`, `Project: ${form.querySelector("#q-msg").value.trim() || "-"}`
+  ].filter((l, i, a) => l !== "" || a[i - 1] !== "");
+  const url = "https://wa.me/67581772141?text=" + encodeURIComponent(lines.join("\n"));
+  st.innerHTML = `Your quote is ready. <a href="${url}" target="_blank" rel="noopener" style="color:var(--lime)">Tap here if WhatsApp did not open.</a>`;
+  window.open(url, "_blank", "noopener");
+});
+
+/* moving, glowing dots in the hero */
+(() => {
+  const cv = document.getElementById("hero-dots"), hero = document.getElementById("home");
+  if (!cv || !cv.getContext) return;
+  const ctx = cv.getContext("2d");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W = 0, H = 0, dpr = 1, pts = [], on = true, t = 0;
+  const make = () => {
+    const n = Math.round(Math.min(90, Math.max(30, W * H / 16000)));
+    pts = Array.from({length: n}, () => ({
+      x: Math.random() * W, y: Math.random() * H,
+      vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25,
+      r: .8 + Math.random() * 1.8, ph: Math.random() * Math.PI * 2, sp: .6 + Math.random() * 1.2
+    }));
+  };
+  const size = () => {
+    dpr = Math.min(2, window.devicePixelRatio || 1);
+    W = hero.clientWidth; H = hero.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    make(); draw();
+  };
+  const link = Math.min(150, Math.max(90, innerWidth / 9));
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+      const a = pts[i], b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d < link) { ctx.strokeStyle = `rgba(169,204,59,${.18 * (1 - d / link)})`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+    }
+    for (const p of pts) {
+      const g = .45 + .55 * (0.5 + 0.5 * Math.sin(t * p.sp + p.ph));
+      const R = p.r * 6 * g;
+      const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, R);
+      grad.addColorStop(0, `rgba(217,240,122,${.55 * g})`); grad.addColorStop(1, "rgba(169,204,59,0)");
+      ctx.fillStyle = grad; ctx.beginPath(); ctx.arc(p.x, p.y, R, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = `rgba(232,246,170,${.5 + .5 * g})`; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+  function step() {
+    if (!on) return;
+    t += .016;
+    for (const p of pts) {
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < -10) p.x = W + 10; if (p.x > W + 10) p.x = -10;
+      if (p.y < -10) p.y = H + 10; if (p.y > H + 10) p.y = -10;
+    }
+    draw(); requestAnimationFrame(step);
+  }
+  const heroObs = new IntersectionObserver(es => { const v = es[0].isIntersecting; if (v && !on && !still) { on = true; requestAnimationFrame(step); } on = v && !still; });
+  const sizeObs = new ResizeObserver(size);
+  sizeObs.observe(hero); heroObs.observe(hero);
+  size();
+  if (still) on = false; else requestAnimationFrame(step);
+})();
+
+/* language */
+const setLang = l => {
+  document.documentElement.lang = l === "tp" ? "tpi" : "en";
+  document.getElementById("lang-en").setAttribute("aria-pressed", l !== "tp");
+  document.getElementById("lang-tp").setAttribute("aria-pressed", l === "tp");
+  try { localStorage.setItem("in4genx-lang", l); } catch (e) {}
+};
+document.getElementById("lang-en").addEventListener("click", () => setLang("en"));
+document.getElementById("lang-tp").addEventListener("click", () => setLang("tp"));
+try { if (localStorage.getItem("in4genx-lang") === "tp") setLang("tp"); } catch (e) {}
+}
+</script>
+</body>
+</html>
